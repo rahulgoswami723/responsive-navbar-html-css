@@ -1,1 +1,1 @@
-responsive navbar using html css  
+responsive navbar and product card using html css  
